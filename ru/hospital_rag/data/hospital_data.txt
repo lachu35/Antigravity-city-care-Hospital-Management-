@@ -1,0 +1,49 @@
+General Hospital Information:
+- Name: City Care Hospital
+- Location: 123 Wellness Blvd, Health City
+- Contact: +1-800-CARE-NOW
+- Email: contact@citycare.com
+
+Departments:
+1. Cardiology
+   - Head: Dr. Sarah Smith
+   - Services: Heart Surgery, ECG, Angiography
+   - OPD Timings: Mon-Fri, 9:00 AM - 1:00 PM
+
+2. Orthopedics
+   - Head: Dr. James Doe
+   - Services: Joint Replacement, Fracture Care, Physiotherapy
+   - OPD Timings: Mon-Sat, 10:00 AM - 4:00 PM
+
+3. Pediatrics
+   - Head: Dr. Emily Chen
+   - Services: Child Vaccinations, General Chekups
+   - OPD Timings: Mon-Fri, 8:00 AM - 12:00 PM
+
+4. Neurology
+   - Head: Dr. Alan Turing
+   - Services: Stroke Management, Epilepsy Treatment
+   - OPD Timings: Tue-Thu, 11:00 AM - 3:00 PM
+
+Appointment Booking Process:
+1. Online: Visit www.citycare.com/book
+2. Phone: Call +1-800-CARE-NOW and press 1 for appointments.
+3. Walk-in: available for emergencies and general OPD.
+
+Visiting Hours:
+- General Wards: 4:00 PM - 7:00 PM
+- ICU: 5:00 PM - 6:00 PM (Only 1 attender allowed)
+
+Emergency Services:
+- Available 24/7.
+- Ambulance Contact: 911 or +1-800-AMBULANCE
+
+Insurance Accepted:
+- BlueCross, Aetna, Medicare, Cigna.
+
+FAQs:
+Q: Do you have a pharmacy?
+A: Yes, we have a 24/7 in-house pharmacy located on the ground floor.
+
+Q: Is parking available?
+A: Yes, we offer free parking for patients and visitors.
